@@ -1,0 +1,45 @@
+{
+  "updated": "2026-12-06T17:50:15Z",
+  "bots": {
+    "dbdbot": {
+      "online": true,
+      "since": "2026-12-06T10:04:53Z",
+      "servers": 0
+    },
+    "eventbot": {
+      "online": true,
+      "since": "2026-12-06T10:04:53Z",
+      "servers": 2
+    },
+    "giveawaybot": {
+      "online": true,
+      "since": "2026-12-06T10:04:53Z",
+      "servers": 4
+    },
+    "mafiabot": {
+      "online": true,
+      "since": "2026-12-06T10:04:53Z",
+      "servers": 5
+    },
+    "rolereactionbot": {
+      "online": true,
+      "since": "2026-12-06T10:04:53Z",
+      "servers": 4
+    },
+    "scribebot": {
+      "online": true,
+      "since": "2026-12-06T10:04:53Z",
+      "servers": 2
+    },
+    "squadbot": {
+      "online": false,
+      "since": null,
+      "servers": null
+    },
+    "ticketbot": {
+      "online": true,
+      "since": "2026-12-06T10:04:53Z",
+      "servers": 3
+    }
+  }
+}
